@@ -1,0 +1,1 @@
+Di progres pekan kedua ini saya masih memikirkan bagaimana konsep dari aplikasi web tersebut, saya berpikir bagaimana aplikasi tersebut akan berjalan seperti sebagaimana mestinya. Tetapi, untuk masalah coding atau scripting disini saya masih sedikit bingung walaupun saya sudah tercetus bagaimana gambaran dari web aplikasinya.
