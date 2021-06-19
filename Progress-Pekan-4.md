@@ -1,0 +1,3 @@
+- Progress ditulis pada bagian wiki github  dengan nama page: Progress Pekan ke-4
+- Sertakan tautan github page project Anda pada kolom komentar pribadi tugas ini
+- Jangan lupa untuk klik tombol serahkan tugas
